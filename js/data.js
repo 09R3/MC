@@ -21,6 +21,13 @@ const PROJECTS = [
     link: "projects/console-archive/",
     linkLabel: "Explore →",
   },
+  {
+    title: "Christmas List",
+    description: "A shared Christmas wish list — add gift ideas and keep track of what's been claimed.",
+    tags: ["Self-hosted"],
+    link: "https://34-234-237-28.sslip.io/",
+    linkLabel: "Open →",
+  },
   // {
   //   title: "Project Name",
   //   description: "One or two sentences about what this is.",
