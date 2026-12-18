@@ -158,9 +158,14 @@ function initScrollSpy() {
 
   let current = sectionIds[0];
   const onScroll = () => {
-    const y = window.scrollY + window.innerHeight * 0.35;
-    for (const el of sections) {
-      if (el.offsetTop <= y) current = el.id;
+    const atBottom = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
+    if (atBottom) {
+      current = sectionIds[sectionIds.length - 1];
+    } else {
+      const y = window.scrollY + window.innerHeight * 0.35;
+      for (const el of sections) {
+        if (el.offsetTop <= y) current = el.id;
+      }
     }
     setActive(current);
   };
