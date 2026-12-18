@@ -32,6 +32,13 @@ const PROJECTS = [
 
 const WEB_APPS = [
   {
+    title: "Disco Doku",
+    description: "A logic puzzle game — place one disco ball per row, column and color, with no two touching.",
+    tags: ["Game", "Puzzle"],
+    image: "apps/disco-doku/screenshot.jpeg",
+    link: "apps/disco-doku/",
+  },
+  {
     title: "Hot Phrase",
     description: "A pass-the-phone party game: describe the word before the timer runs out and the heat rises.",
     tags: ["Game", "PWA"],
